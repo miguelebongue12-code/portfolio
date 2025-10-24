@@ -1,0 +1,188 @@
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Tchoukam Ebonguemigue</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <header>
+    <h1>Tchoukam Ebongue miguel Le Sage</h1>
+    <p>Développeur Web & Mobile — yaoundé — Cameroun</p>
+    <nav>
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#cv">CV</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="accueil">
+    <img src="photos/mg2.jpg" alt="Photo de moi" class="photo-profil" />
+    <h2>Bienvenue sur mon portfolio</h2>
+    <p>Je crée des sites web, des applications web et mobiles. J’ai travaillé sur des projets pour des restaurants, des plateformes de location de maison, et des systèmes de réservation de billets de voyage.</p>
+  </section>
+
+  <section id="competences">
+    <h2>Compétences techniques</h2>
+    <ul>
+      <li>HTML, CSS, JavaScript</li>
+      <li>React, Vue.js, Flutter</li>
+      <li>Node.js, Express, MongoDB</li>
+      <li>Firebase, Git, GitHub</li>
+    </ul>
+  </section>
+
+  <section id="projets">
+    <h2>Mes projets</h2>
+    <div class="project">
+      <h3>Site de restaurant</h3>
+      <p>Commande en ligne, réservation, design moderne.</p>
+      <p><strong>Technologies :</strong> HTML, CSS, JS</p>
+      <a href="https://github.com/tonpseudo/restaurant-site">Voir sur GitHub</a>
+    </div>
+    <div class="project">
+      <h3>Location de maison</h3>
+      <p>Plateforme de gestion et réservation immobilière.</p>
+      <p><strong>Technologies :</strong> React, Firebase</p>
+    </div>
+    <div class="project">
+      <h3>Réservation de billets de voyage</h3>
+      <p>Application mobile pour réserver des trajets.</p>
+      <p><strong>Technologies :</strong> Flutter, Node.js</p>
+    </div>
+  </section>
+
+  <section id="cv">
+    <h2>CV & Expérience</h2>
+         <p> <strong>🎓 Formation académique: </strong> <br>
+       • 	Licence Professionnelle en Génie Logiciel
+            [ Kelden University dans la ville de Yaoundé], [2026-2027] <br>
+           • 	Baccalauréat – Série litteraire
+           [Lycéede Nsami à Efoulan dans la ville de Yaoundé], [2023-2024] <br>
+            • 	Probatoire
+           [Collège Adventiste de Foumbot dans l'Ouest Cameroun], [2020-2021] <br>
+           • 	BEPC
+           [ Collège Adventiste de Foumbot dans l'Ouest Cameroun], [2018-2019] <br>
+           • 	CEPE
+           [École publique du Centre de Foumbot], [2014-2015]
+        </p>
+
+        <p><strong>🛠️ Compétences techniques</strong> <br>
+       - Maintenance et réparation d’appareils électroménagers <br>
+       - Développement web (HTML, CSS, structure de site) <br>
+       - Bonne maîtrise des outils informatiques et logiciels de bureautique <br>
+       - Connaissances en programmation et architecture logicielle
+        </p>
+        <p>
+            <strong>🎨 Compétences artistiques</strong>
+        • 	Artiste instrumentiste : guitare solo <br>
+        • 	Créatif et adaptable dans les environnements artistiques et techniques <br>
+        • 	Capacité à collaborer sur des projets visuels et sonores <br>
+        </p>
+
+        <p>
+            <strong>🚗 Permis de conduire</strong> <br>
+         • 	Titulaire d’un permis de conduire catégorie B (véhicule léger)
+        </p>
+
+    <p><strong>Expérience :</strong> Développement de sites et applications pour divers clients au Cameroun</p>
+  </section>
+
+  <section id="blog">
+    <h2>Blog technique</h2>
+    <p>À venir : articles sur le développement web, mobile, et mes réflexions sur le génie logiciel.</p>
+  </section>
+
+ <section id="contact">
+  <h2>Contact</h2>
+  <form action="https://formspree.io/f/mldpqbkr" method="POST">
+    <input type="text" name="nom" placeholder="Votre nom" required />
+    <input type="email" name="email" placeholder="Votre email" required />
+    <textarea name="message" placeholder="Votre message" required></textarea>
+    <button type="submit">Envoyer</button>
+  </form>
+</section>
+
+   
+ <script>
+  const form = document.querySelector("form");
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const response = await fetch(form.action, {
+      method: "POST",
+      body: new FormData(form),
+      headers: { Accept: "application/json" },
+    });
+    if (response.ok) {
+      alert("Merci ! Votre message a bien été envoyé 👌");
+      form.reset();
+    } else {
+      alert("Erreur : impossible d’envoyer le message 😢");
+    }
+  });
+</script>
+
+
+                                                 <!-- footer-->
+ <footer class="footer">
+  <div class="footer-container">
+    
+    <!-- Logo -->
+    <div class="footer-section logo-section">
+      <img src="photos/logo/loca.jpg" alt="BusLine" class="footer-logo">
+      <p> <strong>ville</strong>  <strong>Yaoundé</strong> mes services sont fiable et de bonne qualites.</p>
+    </div>
+
+    <!-- À propos -->
+    <div class="footer-section">
+      <h3>À propos</h3>
+      <ul>
+        <li><a href="#">mes objectifs</a></li>
+        <li><a href="#">mes priorites</a></li>
+        <li><a href="#">Conditions de travaille</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-section">
+      <h3>Contact</h3>
+      <ul>
+        <li><i class="fa fa-map-marker"></i> yaounde</li>
+        <li><i class="fa fa-phone"></i> +237 6 97764119</li>
+        <li><i class="fa fa-envelope"></i> miguelebongue12@gmail.com</li>
+      </ul>
+    </div>
+
+    <!-- Réseaux sociaux -->
+       <div class="footer-section">
+  <h3>Suivez-nous</h3>
+  <div class="social-icons">
+    <a href="https://www.facebook.com/share/1UTjZYPcfU/?mibextid=wwXIfr"><img src="photos/logo/faceboock bleu.jpg" alt="Facebook"></a>
+    <a href="#"><img src="photos/logo/twitter.jpg" alt="Twitter"></a>
+    <a href="https://wa.me/+237697764119"><img src="photos/logo/whatsapp vert.jpg" alt="WhatsApp"></a>
+    <a href="https://www.instagram.com/mg.melo5?igsh=MXVtbmRzdGQzZ284aQ=="><img src="photos/logo/instagram orange.jpg" alt="Telegram"></a>
+  </div>
+</div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 tchoukam ebongue miguel le sage 👨🏾‍💻.</p>
+  </div>
+</footer>
+  <script>
+    document.querySelector("form").addEventListener("submit", function (e) {
+  e.preventDefault();
+  alert("Merci pour votre message !");
+});
+
+  </script>
+</body>
+</html>
